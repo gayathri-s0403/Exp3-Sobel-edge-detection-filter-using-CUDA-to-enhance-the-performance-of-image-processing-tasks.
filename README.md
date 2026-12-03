@@ -1,9 +1,9 @@
 # Exp3-Sobel-edge-detection-filter-using-CUDA-to-enhance-the-performance-of-image-processing-tasks.
-<h3>AIM:</h3>
-<h3>ENTER YOUR NAME</h3>
-<h3>ENTER YOUR REGISTER NO</h3>
-<h3>EX. NO</h3>
-<h3>DATE</h3>
+
+<h3>GAYATHRI S</h3>
+<h3>212224230073</h3>
+<h3>EX. NO:3</h3>
+<h3>03/12/2026</h3>
 <h1> <align=center> Sobel edge detection filter using CUDA </h3>
   Implement Sobel edge detection filtern using GPU.</h3>
 Experiment Details:
@@ -156,7 +156,14 @@ int main() {
 ```
 
 ## OUTPUT:
+# before edge detection:
+<img width="1600" height="1067" alt="images" src="https://github.com/user-attachments/assets/f3e59fe2-9c52-4e07-9fea-4c8d89727259" />
 
+# after edge detection:
+<img width="656" height="483" alt="Screenshot 2026-12-03 043244" src="https://github.com/user-attachments/assets/7bb2ab14-2569-4227-b5f6-d2880967093c" />
+
+
+## RESULT:
 
 Thus the program has been executed by using CUDA to 0.111744 milliseconds.
 
